@@ -1,0 +1,11 @@
+torch
+torchaudio
+transformers
+pypinyin
+jiwer
+soundfile
+numpy
+pandas
+matplotlib
+seaborn
+tqdm

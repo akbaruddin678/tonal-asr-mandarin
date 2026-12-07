@@ -1,0 +1,20 @@
+{
+  "n_test_utterances": 500,
+  "global_TER": {
+    "point_diff_A_minus_B": -0.00170556540803031,
+    "bootstrap_mean_diff": -0.0017254282352254736,
+    "ci95_low": -0.005168621460748951,
+    "ci95_high": 0.0017807005054885157,
+    "p_value": 0.326,
+    "n_resamples": 2000
+  },
+  "sandhi_TER": {
+    "point_diff_A_minus_B": 0.012564671101256461,
+    "bootstrap_mean_diff": 0.012440619852334042,
+    "ci95_low": -0.008273425167908235,
+    "ci95_high": 0.03552884342319031,
+    "p_value": 0.245,
+    "n_resamples": 2000
+  },
+  "notes": "Paired bootstrap over the 500-utterance test set, 2000 resamples, resampling utterance indices jointly for A and B (paired). refs taken from refs_A.json; condition B used the identical deterministic test split (verified: same seed=42 reset immediately before data rebuild in the Configuration cell, and hyps_A.json was byte-identical across two separate notebook exports)."
+}

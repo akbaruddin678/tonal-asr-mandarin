@@ -1,0 +1,10 @@
+Condition A | tone_target=underlying
+CER   18.27%   SegER 5.87%   TER 3.09%
+Tone confusion (rows=ref, cols=hyp):
+     T1  T2  T3  T4  T5
+T1  1357     8     3    36     0
+T2    10  1416    20    24     2
+T3     7    16  1077    21     1
+T4    30     9    18  2431     0
+T5     1     1     1     1   284
+Sandhi TER: 7.32%
